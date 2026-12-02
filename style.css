@@ -1,49 +1,63 @@
 /*
-   AI helped with: Taco Bell Brand Color Theme & Custom Bootstrap Overrides
-   Prompts:
-   1. Brand Palette: "Write a lightweight style.css override for Bootstrap 5 using Taco Bell's 
-      signature palette (Deep Purple #361356, Hot Pink #E40046, and Baja Teal #00A99D) for the 
-      hero banner, badges, buttons, and card accents."
+   AI Attribution: Assisted with writing custom CSS variable overrides based on the official 
+   Taco Bell brand color palette and design direction I specified.
+   Prompt:
+   1. Custom Theme Overrides: "Create a lightweight style.css override for Bootstrap 5 using 
+      Taco Bell's primary purple (#702082), deep purple (#5C2D73), lavender accents (#A77BCA, 
+      #9679A7), high-contrast black/white surfaces, and subtle card hover transitions."
 */
 
 :root {
-    --tb-purple: #361356;
-    --tb-purple-dark: #240B3B;
+    --tb-purple: #702082;
+    --tb-purple-deep: #5C2D73;
+    --tb-lavender: #A77BCA;
+    --tb-lavender-muted: #9679A7;
     --tb-pink: #E40046;
     --tb-pink-hover: #C2003B;
     --tb-teal: #00A99D;
+    --tb-yellow: #FFC72C;
 }
 
 .tb-navbar {
-    background-color: var(--tb-purple-dark);
+    background-color: var(--tb-purple-deep);
 }
 
 .tb-hero {
-    background: linear-gradient(135deg, var(--tb-purple-dark) 0%, var(--tb-purple) 65%, #541E85 100%);
+    background: linear-gradient(135deg, var(--tb-purple-deep) 0%, var(--tb-purple) 70%, #832997 100%);
 }
 
 .tb-404-number {
-    font-weight: 900;
-    letter-spacing: -0.04em;
-    text-shadow: 4px 4px 0px var(--tb-pink);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: #FFFFFF;
 }
 
 .tb-hero-subtext {
     max-width: 620px;
-    color: #E9DDF5;
+    color: #F3E8F9;
+}
+
+.tb-bg-soft {
+    background-color: #F7F2FA;
 }
 
 .tb-text-purple {
     color: var(--tb-purple);
 }
 
-.tb-text-pink {
-    color: var(--tb-pink);
+.tb-text-lavender {
+    color: var(--tb-lavender);
 }
 
-.tb-badge-pink {
-    background-color: var(--tb-pink);
-    color: #FFFFFF;
+.tb-text-lavender-dark {
+    color: var(--tb-lavender-muted);
+}
+
+/* Badges (Primary Purple, Lavender & Campaign Accents) */
+.tb-badge-lavender {
+    background-color: var(--tb-lavender);
+    color: #1A0620;
+    font-weight: 700;
 }
 
 .tb-badge-purple {
@@ -53,10 +67,17 @@
 
 .tb-badge-teal {
     background-color: var(--tb-teal);
-    color: #082624;
+    color: #062422;
     font-weight: 700;
 }
 
+.tb-badge-yellow {
+    background-color: var(--tb-yellow);
+    color: #1F1700;
+    font-weight: 700;
+}
+
+/* Buttons */
 .tb-btn-pink {
     background-color: var(--tb-pink);
     border-color: var(--tb-pink);
@@ -76,8 +97,8 @@
 }
 
 .tb-btn-purple:hover {
-    background-color: var(--tb-purple-dark);
-    border-color: var(--tb-purple-dark);
+    background-color: var(--tb-purple-deep);
+    border-color: var(--tb-purple-deep);
     color: #FFFFFF;
 }
 
@@ -92,16 +113,23 @@
     color: var(--tb-purple);
 }
 
+/* Cards & Accordion */
 .tb-card {
-    border-top: 5px solid var(--tb-pink) !important;
-    transition: transform 0.2s ease;
+    border: 1px solid #E5D9EC;
+    border-top: 5px solid var(--tb-purple);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .tb-card:hover {
     transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(112, 32, 130, 0.14) !important;
 }
 
 .accordion-button:not(.collapsed) {
-    background-color: #F4ECFC;
+    background-color: #EFE4F6;
     color: var(--tb-purple);
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.25rem rgba(167, 123, 202, 0.35);
 }
