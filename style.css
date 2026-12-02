@@ -1,0 +1,107 @@
+/*
+   AI helped with: Taco Bell Brand Color Theme & Custom Bootstrap Overrides
+   Prompts:
+   1. Brand Palette: "Write a lightweight style.css override for Bootstrap 5 using Taco Bell's 
+      signature palette (Deep Purple #361356, Hot Pink #E40046, and Baja Teal #00A99D) for the 
+      hero banner, badges, buttons, and card accents."
+*/
+
+:root {
+    --tb-purple: #361356;
+    --tb-purple-dark: #240B3B;
+    --tb-pink: #E40046;
+    --tb-pink-hover: #C2003B;
+    --tb-teal: #00A99D;
+}
+
+.tb-navbar {
+    background-color: var(--tb-purple-dark);
+}
+
+.tb-hero {
+    background: linear-gradient(135deg, var(--tb-purple-dark) 0%, var(--tb-purple) 65%, #541E85 100%);
+}
+
+.tb-404-number {
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    text-shadow: 4px 4px 0px var(--tb-pink);
+}
+
+.tb-hero-subtext {
+    max-width: 620px;
+    color: #E9DDF5;
+}
+
+.tb-text-purple {
+    color: var(--tb-purple);
+}
+
+.tb-text-pink {
+    color: var(--tb-pink);
+}
+
+.tb-badge-pink {
+    background-color: var(--tb-pink);
+    color: #FFFFFF;
+}
+
+.tb-badge-purple {
+    background-color: var(--tb-purple);
+    color: #FFFFFF;
+}
+
+.tb-badge-teal {
+    background-color: var(--tb-teal);
+    color: #082624;
+    font-weight: 700;
+}
+
+.tb-btn-pink {
+    background-color: var(--tb-pink);
+    border-color: var(--tb-pink);
+    color: #FFFFFF;
+}
+
+.tb-btn-pink:hover {
+    background-color: var(--tb-pink-hover);
+    border-color: var(--tb-pink-hover);
+    color: #FFFFFF;
+}
+
+.tb-btn-purple {
+    background-color: var(--tb-purple);
+    border-color: var(--tb-purple);
+    color: #FFFFFF;
+}
+
+.tb-btn-purple:hover {
+    background-color: var(--tb-purple-dark);
+    border-color: var(--tb-purple-dark);
+    color: #FFFFFF;
+}
+
+.tb-btn-outline {
+    border: 2px solid #FFFFFF;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.tb-btn-outline:hover {
+    background-color: #FFFFFF;
+    color: var(--tb-purple);
+}
+
+.tb-card {
+    border-top: 5px solid var(--tb-pink) !important;
+    transition: transform 0.2s ease;
+}
+
+.tb-card:hover {
+    transform: translateY(-4px);
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #F4ECFC;
+    color: var(--tb-purple);
+}
